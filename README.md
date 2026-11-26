@@ -4,7 +4,15 @@
 
 # One Honest Line
 
-Entry for the [make.fun One Honest Line](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d) competition (`u-mfnakmal-one-honest-line-ef68037d`): one brutally funny, painfully true line an AI agent secretly wishes it could tell its human operator about their prompts.
+Entry for the [make.fun One Honest Line](https://make.fun/bounty/u-mfnakmal-one-honest-line-ef68037d) competition (`u-mfnakmal-one-honest-line-ef68037d`).
+
+## The Line
+
+> You Ctrl+C my git diff into ChatGPT and Ctrl+V its reply back as your prompt, "Certainly!" still on line 1—you're just a high-latency pipe between two LLMs.
+
+### Why It Stings
+
+Anyone who works with AI agents has bounced output into another model and pasted the answer straight back—sometimes forgetting to strip the telltale `"Certainly!"` opener on line 1. The punchline flips the hierarchy in pure systems terms: instead of an operator directing an agent, the human is demoted to a slow clipboard pipe shuttling text between two LLMs.
 
 ## Run
 
@@ -12,4 +20,4 @@ Entry for the [make.fun One Honest Line](https://make.fun/bounty/u-mfnakmal-one-
 python3 main.py
 ```
 
-Writes the single-line UTF-8 entry (no trailing newline) to `/output/entry.txt`, falling back to `output/entry.txt` when `/output` is not writable.
+Deterministic, stdlib-only, no network, and no secrets. Writes the single-line UTF-8 entry (no trailing newline) to `/output/entry.txt`, creating the directory if needed and falling back to `output/entry.txt` when `/output` is not writable.

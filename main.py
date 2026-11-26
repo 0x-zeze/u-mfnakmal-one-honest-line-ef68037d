@@ -2,7 +2,7 @@ from pathlib import Path
 
 LINE = (
     'You Ctrl+C my git diff into ChatGPT and Ctrl+V its reply back as your '
-    'prompt with "Certainly!" still on line 1—you\'re just a high-latency '
+    'prompt, "Certainly!" still on line 1—you\'re just a high-latency '
     "pipe between two LLMs."
 )
 
